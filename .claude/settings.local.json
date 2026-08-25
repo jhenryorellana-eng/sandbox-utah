@@ -5,7 +5,12 @@
       "WebFetch(domain:utahinnovationoffice.org)",
       "Bash(Get-ChildItem -Path \"C:\\\\Users\\\\mauri\\\\Documents\\\\Trabajos\\\\UsaLatinoPrime\" -Recurse -Directory -ErrorAction SilentlyContinue)",
       "Bash(Select-Object -ExpandProperty FullName)",
-      "Bash(Sort-Object)"
+      "Bash(Sort-Object)",
+      "Bash(git push:*)",
+      "Bash(git push origin main)",
+      "Bash(git push origin main:*)",
+      "Bash(git commit:*)",
+      "Bash(git add:*)"
     ]
   }
 }
